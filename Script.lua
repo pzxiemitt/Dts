@@ -1,3 +1,5 @@
+local SoundService = game:GetService("SoundService")
+
 local function aplicarAjuste(som)
     if som:IsA("Sound") then
         if som:FindFirstChild("Configurado") then return end
@@ -7,10 +9,16 @@ local function aplicarAjuste(som)
         marcador.Parent = som
 
         local eq = Instance.new("EqualizerSoundEffect")
-        eq.LowGain = -5
-        eq.MidGain = -15
-        eq.HighGain = -6
+        eq.LowGain = 2
+        eq.MidGain = -12
+        eq.HighGain = -2
         eq.Parent = som
+
+        local comp = Instance.new("CompressorSoundEffect")
+        comp.Threshold = -22
+        comp.Ratio = 1.5
+        comp.Attack = 0.01
+        comp.Parent = som
     end
 end
 
