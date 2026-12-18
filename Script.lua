@@ -9,8 +9,8 @@ local function aplicarAjuste(som)
         marcador.Parent = som
 
         local eq = Instance.new("EqualizerSoundEffect")
-        eq.LowGain = -30
-        eq.MidGain = 2
+        eq.LowGain = -40
+        eq.MidGain = 4
         eq.Parent = som
     end
 end
