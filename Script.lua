@@ -10,15 +10,15 @@ local function aplicarAjuste(som)
 
         local eq = Instance.new("EqualizerSoundEffect")
         eq.LowGain = 2
-        eq.MidGain = -4
+        eq.MidGain = -14
         eq.HighGain = -2
         eq.Parent = som
 
         local comp = Instance.new("CompressorSoundEffect")
-        comp.Threshold = -18
-        comp.Ratio = 4
+        comp.Threshold = -12
+        comp.Ratio = 2.5
         comp.Attack = 0.01
-        comp.Release = 0.12
+        comp.Release = 0.18
         comp.Parent = som
     end
 end
