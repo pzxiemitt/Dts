@@ -13,13 +13,6 @@ local function aplicarAjuste(som)
         eq.MidGain = -2
         eq.HighGain = 6
         eq.Parent = som
-
-        local comp = Instance.new("CompressorSoundEffect")
-        comp.Threshold = -18
-        comp.Ratio = 3.5
-        comp.Attack = 0.004
-        comp.Release = 0.18
-        comp.Parent = som
     end
 end
 
